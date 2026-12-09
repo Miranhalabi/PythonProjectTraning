@@ -15,21 +15,21 @@ def test_women_category(setup_playwright):
     page = setup_playwright
     main_page = MainPage(page)
     main_page.click_women()
-    assert "woman" in page.url.lower()
+    assert "woman" in page.url.lower(), "Women category did not open"
 
 
 def test_men_category(setup_playwright):
     page = setup_playwright
     main_page = MainPage(page)
     main_page.click_men()
-    assert "man" in page.url.lower()
+    assert "man" in page.url.lower(), "Men category did not open"
 
 
 def test_influencers_category(setup_playwright):
     page = setup_playwright
     main_page = MainPage(page)
     main_page.click_influencers()
-    assert "influencer" in page.url.lower()
+    assert "influencer" in page.url.lower(), "Influencers category did not open"
 
 def test_tabs_text(setup_playwright):
     page = setup_playwright
